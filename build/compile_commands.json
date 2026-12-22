@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/mar-dell/Universidad/IC/P2/build",
+  "command": "/usr/bin/g++   -g -std=gnu++17 -o CMakeFiles/evo.dir/main.cpp.o -c /home/mar-dell/Universidad/IC/P2/main.cpp",
+  "file": "/home/mar-dell/Universidad/IC/P2/main.cpp",
+  "output": "CMakeFiles/evo.dir/main.cpp.o"
+}
+]
