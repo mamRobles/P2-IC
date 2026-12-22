@@ -14,9 +14,10 @@ int main(){
 //devolver la mejor solución 
     ifstream file;
     file.open("qap.datos/tai256c.dat");
-    int data= 0;
-    file >> data;
-    cout<<data<<endl;
+    int TAM= 0;
+    file >> TAM;
+
+    cout<<TAM<<endl;
     file.close();
     return 0;
 }
